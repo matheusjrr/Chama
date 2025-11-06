@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "n7uy/zSbc6M=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\Área de Trabalho\\Matheus\\Projetos\\csharp\\Chama\\chama.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Gabriel\\.nuget\\packages\\system.data.sqlite\\2.0.2\\system.data.sqlite.2.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

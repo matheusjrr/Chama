@@ -1,0 +1,272 @@
+/* Variáveis de cores e padrão */
+:root {
+    --dark: #2F374C;
+    --light: #EDEDED;
+    --muted: #6b7280;
+    --primary: #3B82F6; /* azul principal (substitui rosa) */
+    --primary-dark: #1E40AF; /* azul do menu lateral ao hover/ativo */
+    --success: #10B981;
+    --error: #EF4444;
+    --card-w: 1000px;
+    --radius: 12px;
+    --shadow: 0 8px 24px rgba(47,55,76,0.06);
+    --glass: rgba(255,255,255,0.9);
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: var(--light);
+    color: var(--dark);
+}
+
+header.site-header {
+    background: var(--dark);
+    color: #fff;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-inner {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+}
+
+.brand-logo {
+    width: 40px;
+    margin-right: 10px;
+    border-radius: 50%;
+    background: white;
+    padding: 5px;
+}
+
+.brand-title {
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.main-nav a {
+    margin: 0 10px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+    .main-nav a.active {
+        border-bottom: 2px solid var(--primary);
+    }
+
+.profile-area i {
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+.layout {
+    display: flex;
+    min-height: calc(100vh - 60px);
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    width: 220px;
+    background: #0b152b;
+    color: #fff;
+    padding: 20px;
+    border-bottom-left-radius: var(--radius);
+    border-bottom-right-radius: var(--radius);
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+}
+
+    .sidebar ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .sidebar li {
+        padding: 12px 10px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        border-radius: var(--radius);
+        margin-bottom: 8px;
+        transition: 0.3s;
+    }
+
+        .sidebar li i {
+            margin-right: 10px;
+        }
+
+        .sidebar li:hover,
+        .sidebar li.active {
+            background: var(--primary-dark);
+        }
+
+        /* Para links no sidebar sem quebrar a formatação */
+        .sidebar li a {
+            display: flex;
+            align-items: center;
+            color: #fff;
+            text-decoration: none;
+            width: 100%;
+        }
+
+.page {
+    flex: 1;
+    padding: 30px;
+    max-width: var(--card-w);
+    margin: 0 auto;
+}
+
+.hero-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.search-area {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.nav-btn {
+    background: var(--glass);
+    border: none;
+    padding: 10px 20px;
+    margin: 0 5px;
+    cursor: pointer;
+    border-radius: var(--radius);
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+    .nav-btn.active,
+    .nav-btn:hover {
+        background: var(--primary);
+        color: #fff;
+    }
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 20px;
+}
+
+    .card label {
+        display: block;
+        margin-top: 10px;
+        margin-bottom: 5px;
+        font-weight: 600;
+    }
+
+    .card select,
+    .card textarea {
+        width: 100%;
+        padding: 8px;
+        border-radius: var(--radius);
+        border: 1px solid #ccc;
+    }
+
+.btn-chamado {
+    display: block; /* transforma em bloco */
+    margin: 15px auto 0; /* centraliza horizontalmente */
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: var(--radius);
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+    .btn-chamado:hover {
+        background: #2563EB;
+    }
+
+.faq-section {
+    display: none;
+    margin-top: 20px;
+}
+
+    .faq-section.active {
+        display: block;
+    }
+
+.faq-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+    .faq-table thead {
+        background-color: #1a3266; /* azul diferente para o cabeçalho */
+        color: #fff; /* texto branco */
+    }
+
+    .faq-table th, .faq-table td {
+        padding: 12px;
+        text-align: left;
+        border-bottom: 1px solid #eee;
+    }
+
+.status.pendente {
+    color: #F59E0B;
+    font-weight: 600;
+}
+
+.status.concluido {
+    color: var(--success);
+    font-weight: 600;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: var(--radius);
+    width: 400px;
+    max-width: 90%;
+    position: relative;
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}

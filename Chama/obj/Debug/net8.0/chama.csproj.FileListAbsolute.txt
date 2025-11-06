@@ -1,0 +1,17 @@
+C:\Users\Gabriel\OneDrive\Documentos\Área de Trabalho\Matheus\Projetos\csharp\Chama\bin\Debug\net8.0\chama.exe
+C:\Users\Gabriel\OneDrive\Documentos\Área de Trabalho\Matheus\Projetos\csharp\Chama\bin\Debug\net8.0\chama.deps.json
+C:\Users\Gabriel\OneDrive\Documentos\Área de Trabalho\Matheus\Projetos\csharp\Chama\bin\Debug\net8.0\chama.runtimeconfig.json
+C:\Users\Gabriel\OneDrive\Documentos\Área de Trabalho\Matheus\Projetos\csharp\Chama\bin\Debug\net8.0\chama.dll
+C:\Users\Gabriel\OneDrive\Documentos\Área de Trabalho\Matheus\Projetos\csharp\Chama\bin\Debug\net8.0\chama.pdb
+C:\Users\Gabriel\OneDrive\Documentos\Área de Trabalho\Matheus\Projetos\csharp\Chama\bin\Debug\net8.0\System.Data.SQLite.dll
+C:\Users\Gabriel\OneDrive\Documentos\Área de Trabalho\Matheus\Projetos\csharp\Chama\obj\Debug\net8.0\chama.csproj.AssemblyReference.cache
+C:\Users\Gabriel\OneDrive\Documentos\Área de Trabalho\Matheus\Projetos\csharp\Chama\obj\Debug\net8.0\chama.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gabriel\OneDrive\Documentos\Área de Trabalho\Matheus\Projetos\csharp\Chama\obj\Debug\net8.0\chama.AssemblyInfoInputs.cache
+C:\Users\Gabriel\OneDrive\Documentos\Área de Trabalho\Matheus\Projetos\csharp\Chama\obj\Debug\net8.0\chama.AssemblyInfo.cs
+C:\Users\Gabriel\OneDrive\Documentos\Área de Trabalho\Matheus\Projetos\csharp\Chama\obj\Debug\net8.0\chama.csproj.CoreCompileInputs.cache
+C:\Users\Gabriel\OneDrive\Documentos\Área de Trabalho\Matheus\Projetos\csharp\Chama\obj\Debug\net8.0\chama.csproj.Up2Date
+C:\Users\Gabriel\OneDrive\Documentos\Área de Trabalho\Matheus\Projetos\csharp\Chama\obj\Debug\net8.0\chama.dll
+C:\Users\Gabriel\OneDrive\Documentos\Área de Trabalho\Matheus\Projetos\csharp\Chama\obj\Debug\net8.0\refint\chama.dll
+C:\Users\Gabriel\OneDrive\Documentos\Área de Trabalho\Matheus\Projetos\csharp\Chama\obj\Debug\net8.0\chama.pdb
+C:\Users\Gabriel\OneDrive\Documentos\Área de Trabalho\Matheus\Projetos\csharp\Chama\obj\Debug\net8.0\chama.genruntimeconfig.cache
+C:\Users\Gabriel\OneDrive\Documentos\Área de Trabalho\Matheus\Projetos\csharp\Chama\obj\Debug\net8.0\ref\chama.dll
